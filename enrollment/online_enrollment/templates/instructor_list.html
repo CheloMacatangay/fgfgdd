@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Instructor</h1>
+        <ul>
+            {%for instructor in instructor%}
+                <li>{{instructor.first_name|upper}}
+                    {{instructor.last_name|upper}}
+                    {{instructor.email|upper}}
+                    {{instructor.contact|upper}}
+                    {{instructor.subject|upper}}
+                </li>
+            {%empty%}
+                <li>no instructor found</li>
+            {%endfor%}
+
+        </ul>
+    
+</body>s
+</html>

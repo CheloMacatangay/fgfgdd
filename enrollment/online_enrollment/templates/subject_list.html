@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Subject</h1>
+        <ul>
+            {%for subjects in subjects%}
+                <li>{{subjects.name_sub |upper}}
+                    {{subjects.schedule |upper}}
+                    {{subjects.instructor |upper}}
+                    {{subjects.units |upper}}
+                    {{subjects.sem |upper}}
+
+                </li>
+            {%empty%}
+                <li>no subjects found</li>
+            {%endfor%}
+
+        </ul>
+    
+</body>
+</html>
